@@ -97,4 +97,22 @@ Workout-Tracker/
 ```
 
 ## 🔒 Environment Variables
-Make sure you create a `config.py` in your backend or set up an `.env` file to manage secret keys and database URLs safely. These should be kept local and stay out of version control.
+
+To run the backend, you'll need a configuration file. You can find an example configuration located at `backend/app/config.example.py`.
+
+Copy this file to create your own local active configuration:
+
+```bash
+cd backend/app/
+cp config.example.py config.py
+```
+*(Make sure to update the database URL and keys inside `config.py` to match your local setup. This file is ignored by git to keep your secrets safe!)*
+
+---
+
+## 🔮 Future Plans
+
+We have exciting plans to expand the Workout Tracker ecosystem to include seamless multi-device support:
+
+- 📱 **Mobile App (Smartphone)**: A dedicated mobile application (potentially built in React Native or Flutter) to allow users to log their workouts directly on their phones.
+- ⌚ **Smartwatch Integration**: A companion app for smartwatches to track activities in real-time right from your wrist!
